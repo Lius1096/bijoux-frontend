@@ -1,0 +1,39 @@
+/* Définition de l'animation de défilement */
+@keyframes scrollImages {
+  0% {
+    transform: translateX(100%);
+  }
+  100% {
+    transform: translateX(-100%);
+  }
+}
+
+/* Appliquer l'animation à la section des images */
+.animate-scroll-images {
+  display: flex;
+  animation: scrollImages 15s linear infinite;
+}
+
+/* Animation pour afficher le texte et le bouton quand l'image est dans la bonne position */
+@keyframes opacityIn {
+  0% {
+    opacity: 0;
+  }
+  70% {
+    opacity: 0;
+  }
+  100% {
+    opacity: 1;
+  }
+}
+
+/* Ajouter l'animation d'opacité à l'élément texte et bouton */
+.animate-opacity-1 {
+  animation: opacityIn 1s forwards;
+  animation-delay: 10s; /* Ajuster pour correspondre au moment où l'image arrive */
+}
+
+/* Ajouter des espacements pour le bouton, s'assurer qu'il ne gêne pas l'affichage */
+button {
+  margin-top: 10px;
+}
